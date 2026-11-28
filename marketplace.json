@@ -1,0 +1,36 @@
+{
+  "name": "意见反馈插件市场",
+  "updated": "2026-11-29",
+  "plugins": [
+    {
+      "slug": "keyword-alert",
+      "name": "关键词预警",
+      "version": "1.0.0",
+      "description": "学生提交反馈时自动匹配敏感关键词并记录，后台可查看预警列表。",
+      "author": "石门中学信息中心",
+      "homepage": "https://github.com/opesfrp/plugins-system",
+      "download": "https://github.com/opesfrp/plugins-system/releases/download/v1.0.0/keyword-alert-1.0.0.zip",
+      "min_app": "2.0"
+    },
+    {
+      "slug": "feishu-archive",
+      "name": "飞书归档",
+      "version": "1.0.0",
+      "description": "把学生反馈自动写入飞书多维表格，提交、回复、评价都会同步更新。",
+      "author": "石门中学信息中心",
+      "homepage": "https://github.com/opesfrp/plugins-system",
+      "download": "https://github.com/opesfrp/plugins-system/releases/download/v1.0.0/feishu-archive-1.0.0.zip",
+      "min_app": "2.0"
+    },
+    {
+      "slug": "oauth-login",
+      "name": "OAuth 登录",
+      "version": "1.0.0",
+      "description": "后台绑定飞书、钉钉或通用 OAuth2 账号，并使用第三方账号登录后台。",
+      "author": "石门中学信息中心",
+      "homepage": "https://github.com/opesfrp/plugins-system",
+      "download": "https://github.com/opesfrp/plugins-system/releases/download/v1.0.0/oauth-login-1.0.0.zip",
+      "min_app": "2.8"
+    }
+  ]
+}
