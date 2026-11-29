@@ -31,6 +31,16 @@
       "homepage": "https://github.com/opesfrp/plugins-system",
       "download": "https://github.com/opesfrp/plugins-system/releases/download/v1.0.0.0/oauth-login-1.0.0.zip",
       "min_app": "2.8"
+    },
+        {
+      "slug": "edgeone-real-ip",
+      "name": "EdgeOne 真实 IP",
+      "version": "1.0.0",
+      "description": "识别 EdgeOne 回源请求头，把反馈记录中的 CDN 节点 IP 替换为真实客户端 IP。",
+      "author": "石门中学信息中心",
+      "homepage": "https://github.com/opesfrp/plugins-system",
+      "download": "https://github.com/opesfrp/plugins-system/releases/download/v1.0.0.0/edgeone-real-ip-1.0.0.zip",
+      "min_app": "2.0"
     }
   ]
 }
